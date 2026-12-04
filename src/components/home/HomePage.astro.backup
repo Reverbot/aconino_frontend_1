@@ -9,7 +9,7 @@ import imgComision from '../../assets/images/reconocimiento-comision.png';
 import imgCompensar from '../../assets/images/reconocimiento-compensar.png';
 import imgConcejo from '../../assets/images/reconocimiento-concejo.png';
 import imgHeroBg from '../../assets/images/hero-background-blue.png';
-import imgEquipo from '../../assets/images/equipo-principal.jpg';
+import imgEquipo from '../../assets/images/materiales-terapia-generica.webp';
 import imgProgramasHero from '../../assets/images/programas-hero.jpg';
 import { getImage } from 'astro:assets';
 

@@ -6,9 +6,8 @@ category: inclusion
 excerpt: Conoce ACONIÑO, asociación en Bogotá que acompaña a niños y jóvenes
   mediante fisioterapia, terapia ocupacional, fonoaudiología, psicología y
   PediaSuit.
-image: images/aconiño-norte-y-américas.webp
-imageAlt: Aconiño Bogotá Equipo de Fisioterapeutas, psicólogos, fonoaudiólogos y
-  terapeutas ocupacionales
+image: ../../assets/images/materiales-terapia-generica.webp
+imageAlt: "Imagen ilustrativa de materiales de terapia: aros, bloques de madera, pelota y colchoneta"
 author: Asociación Aconiño
 draft: false
 seoTitle: Rehabilitación infantil en Bogotá
