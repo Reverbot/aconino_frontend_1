@@ -24,8 +24,8 @@ The website is Spanish-language and built with Astro. The existing Apóyanos rou
 
 ## Capabilities and Constraints
 
-- The existing Apóyanos page describes Bancolombia savings account 69900010357, held by Asociación Centro de Atención para Niños TR, as a provisional transfer method for Centro Día; it also links visitors to WhatsApp at +57 313 391 0760.
-- No online payment processor or campaign-specific fundraising goal/current total is present in the supplied material. Those amounts remain undecided and must not be fabricated.
+- The Apóyanos page links to the user-provided Wompi checkout at https://checkout.wompi.co/l/VPOS_IfvNd1 and offers Bancolombia savings account 69900010357, held by Asociación Centro de Atención para Niños TR, as another way to contribute. Visitors can also contact Aconiño via WhatsApp at +57 313 391 0760.
+- No campaign-specific fundraising goal or current total is present in the supplied material. Those amounts remain undecided and must not be fabricated.
 - The copy's first-12-month targets (80% functional capacity improvement, 70% greater independence in daily activities, 60% functional digital skills, and 30% participation in vocational or inclusive work pathways) are project goals, not achieved results.
 - The project is planned for an initial 40 direct beneficiaries and an estimated 100 relatives and caregivers.
 

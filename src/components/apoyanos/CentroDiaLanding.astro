@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import heroImage from '../../assets/images/equipo-principal.jpg';
 
 const phone = '573133910760';
+const wompiUrl = 'https://checkout.wompi.co/l/VPOS_IfvNd1';
 const donateMessage = encodeURIComponent('Hola, quiero conocer cómo puedo aportar a Aconiño Centro Día.');
 const companyMessage = encodeURIComponent('Hola, quiero conocer las opciones para vincular a mi empresa con Aconiño Centro Día.');
 const updatesMessage = encodeURIComponent('Hola, quiero seguir los avances de Aconiño Centro Día.');
@@ -266,10 +267,10 @@ const updates = [
             <li class="border-t border-primary/20 py-4 text-base font-bold leading-6 text-primary sm:py-5 sm:text-lg">{item}</li>
           ))}
         </ul>
-        <a href={`https://wa.me/${phone}?text=${donateMessage}`} target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex min-h-14 items-center justify-center rounded-full bg-primary px-7 py-4 text-center text-sm font-extrabold text-white shadow-[0_7px_20px_rgba(12,32,112,0.16)] transition-colors hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:text-base">
+        <a href="#aportar" class="mt-7 inline-flex min-h-14 items-center justify-center rounded-full bg-primary px-7 py-4 text-center text-sm font-extrabold text-white shadow-[0_7px_20px_rgba(12,32,112,0.16)] transition-colors hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:text-base">
           Quiero aportar al nuevo centro
         </a>
-        <p class="mt-3 max-w-lg text-sm leading-6 text-[#5c6882]">Escríbenos para conocer cómo realizar tu aporte y resolver tus preguntas.</p>
+        <p class="mt-3 max-w-lg text-sm leading-6 text-[#5c6882]">Puedes pagar en línea o hacer una transferencia bancaria.</p>
       </div>
     </div>
   </section>
@@ -282,21 +283,27 @@ const updates = [
       </div>
 
       <div class="self-center border-t border-white/25 pt-6 lg:border-l lg:border-t-0 lg:pl-9 lg:pt-0">
-        <p class="text-xs font-extrabold uppercase tracking-[0.13em] text-accent">Método provisional de aporte</p>
-        <h3 class="mt-2 text-2xl font-extrabold sm:text-3xl">Transferencia Bancolombia</h3>
-        <p class="mt-4 text-sm font-semibold text-white/80">Cuenta de ahorros</p>
-        <div class="mt-2 flex flex-wrap items-center gap-3">
-          <p class="text-3xl font-extrabold tracking-[0.02em] text-accent sm:text-4xl">69900010357</p>
-          <button type="button" data-copy-account data-account-number="69900010357" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-white/55 px-4 py-2 text-xs font-extrabold text-white transition-colors hover:border-accent hover:bg-accent hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" aria-label="Copiar número de cuenta Bancolombia">
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-            <span data-copy-label>Copiar cuenta</span>
-          </button>
+        <p class="text-xs font-extrabold uppercase tracking-[0.13em] text-accent">Elige cómo aportar</p>
+        <h3 class="mt-2 text-2xl font-extrabold sm:text-3xl">Pago en línea con Wompi</h3>
+        <p class="mt-3 text-sm leading-6 text-white/80">Haz tu aporte a través de la pasarela de pagos de Wompi.</p>
+        <a href={wompiUrl} target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex min-h-14 items-center justify-center rounded-full bg-accent px-7 py-4 text-center text-sm font-extrabold text-primary transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-base">Ir a pagar con Wompi</a>
+        <p class="mt-3 text-xs leading-5 text-white/70">El pago se realiza en el sitio externo de Wompi.</p>
+
+        <div class="mt-8 border-t border-white/25 pt-7">
+          <h3 class="text-2xl font-extrabold sm:text-3xl">Transferencia Bancolombia</h3>
+          <p class="mt-4 text-sm font-semibold text-white/80">Cuenta de ahorros</p>
+          <div class="mt-2 flex flex-wrap items-center gap-3">
+            <p class="break-all text-3xl font-extrabold tracking-[0.02em] text-accent sm:text-4xl">69900010357</p>
+            <button type="button" data-copy-account data-account-number="69900010357" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-white/55 px-4 py-2 text-xs font-extrabold text-white transition-colors hover:border-accent hover:bg-accent hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" aria-label="Copiar número de cuenta Bancolombia">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              <span data-copy-label>Copiar cuenta</span>
+            </button>
+          </div>
+          <p class="mt-4 text-sm leading-6 text-white/80">A nombre de <strong class="font-extrabold text-white">Asociación Centro de Atención para Niños TR</strong></p>
+          <p class="mt-3 min-h-5 text-xs font-bold text-accent" data-copy-status aria-live="polite"></p>
+          <a href="/apoyanos/gracias" class="mt-2 inline-flex text-sm font-bold text-white underline decoration-white/50 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Ya hice una transferencia</a>
         </div>
-        <p class="mt-4 text-sm leading-6 text-white/80">A nombre de <strong class="font-extrabold text-white">Asociación Centro de Atención para Niños TR</strong></p>
-        <p class="mt-3 min-h-5 text-xs font-bold text-accent" data-copy-status aria-live="polite"></p>
-        <a href={`https://wa.me/${phone}?text=${donateMessage}`} target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex min-h-12 items-center justify-center rounded-full bg-accent px-6 py-3 text-center text-sm font-extrabold text-primary transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Consultar otras formas de aportar</a>
-        <p class="mt-3 text-xs leading-5 text-white/70">Esta transferencia es un método provisional; el pago en línea aún está en desarrollo.</p>
-        <a href="/apoyanos/gracias" class="mt-5 inline-flex text-sm font-bold text-white underline decoration-white/50 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Ya hice una transferencia</a>
+        <a href={`https://wa.me/${phone}?text=${donateMessage}`} target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex text-sm font-bold text-white underline decoration-white/50 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">¿Tienes preguntas sobre tu aporte? Escríbenos</a>
       </div>
     </div>
   </section>
